@@ -1,4 +1,4 @@
-# Rust Library With Python Wrapper
+# PyO3 Clean Library Template
 
 This project shows a clean way to build:
 
@@ -23,7 +23,7 @@ The objective of this project is to learn how to:
 ## Recommended directory structure
 
 ```text
-pythonlib3/
+pyo3-clean-library-template/
 ├── Cargo.toml
 ├── README.md
 ├── crates/
