@@ -1,0 +1,12 @@
+[package]
+name = "pylib"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "pylib"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = {version = "0.28.2", features = ["extension-module"]}
+rslib = {workspace = true}

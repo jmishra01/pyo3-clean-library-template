@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="EMPTY_MODULE" version="4">
+  <component name="FacetManager">
+    <facet type="Python" name="Python facet">
+      <configuration sdkName="Python 3.11 (pythonlib3)" />
+    </facet>
+  </component>
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$/../pyo3-clean-library-template">
+      <sourceFolder url="file://$MODULE_DIR$/../pyo3-clean-library-template/crates/rslib/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../pyo3-clean-library-template/pylib/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../pyo3-clean-library-template/src" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/../pyo3-clean-library-template/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/../pyo3-clean-library-template/crates/rslib/target" />
+      <excludeFolder url="file://$MODULE_DIR$/../pyo3-clean-library-template/target" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="Python 3.11 (pythonlib3) interpreter library" level="application" />
+  </component>
+</module>

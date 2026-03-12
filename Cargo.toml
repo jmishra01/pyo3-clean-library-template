@@ -1,0 +1,6 @@
+[workspace]
+members = ["crates/*", "pylib"]
+resolver = "3"
+
+[workspace.dependencies]
+rslib = {path = "crates/rslib" }
